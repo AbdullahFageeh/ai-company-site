@@ -113,7 +113,7 @@
             <li>تعديلان مجاناً خلال أسبوعين بعد التسليم</li>
             <li>استضافة مجانية على GitHub Pages</li>
           </ul>
-          <a href="#contact" class="btn">اطلب الباقة</a>
+          <a href="https://wa.me/966595266637?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9" rel="noopener" class="btn">اطلب الباقة</a>
         </article>
         <article class="price-card featured">
           <h3>الباقة الكاملة <span class="en" dir="ltr">Standard</span></h3>
@@ -124,7 +124,7 @@
             <li>نموذج تواصل أو طلب عرض</li>
             <li>3 أشهر دعم فني بعد التسليم</li>
           </ul>
-          <a href="#contact" class="btn btn-primary">اطلب الباقة</a>
+          <a href="https://wa.me/966595266637?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9" rel="noopener" class="btn btn-primary">اطلب الباقة</a>
         </article>
         <article class="price-card">
           <h3>باقة Care الشهرية <span class="en" dir="ltr">Care</span></h3>
@@ -135,7 +135,7 @@
             <li>نسخ احتياطي أسبوعي ومراقبة الموقع</li>
             <li>تقرير شهري مختصر بالأرقام</li>
           </ul>
-          <a href="#contact" class="btn">اطلب الباقة</a>
+          <a href="https://wa.me/966595266637?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%A7%D9%82%D8%A9%20Care%20%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9" rel="noopener" class="btn">اطلب الباقة</a>
         </article>
       </div>
       <p class="price-note">باقة محتوى اختيارية: 400 ر.س شهرياً — 12 نصاً قصيراً + 4 تصاميم + جدول نشر أسبوعي.</p>
@@ -199,8 +199,9 @@
           <p>تيليجرام: <a href="https://t.me/KSADealsTodayBot" target="_blank" rel="noopener">@KSADealsTodayBot</a></p>
           <p>القناة: <a href="https://t.me/ksadealstoday" target="_blank" rel="noopener">https://t.me/ksadealstoday</a></p>
           <p>GitHub: <a href="https://github.com/AbdullahFageeh" target="_blank" rel="noopener">https://github.com/AbdullahFageeh</a></p>
+          <p>واتساب: <a href="https://wa.me/966595266637" rel="noopener">+966595266637</a></p>
           <p class="location">جدة ، المملكة العربية السعودية</p>
-          <!-- TODO(owner): استبدل قنوات تيليجرام برقم واتساب وبريد إلكتروني حقيقي قبل التوسع. -->
+          <!-- TODO(owner): رقم واتساب مضاف. أضف بريداً إلكترونياً حقيقياً عند توفره. -->
         </div>
         <form class="contact-form" action="#" method="POST">
           <label for="name">اسمك <span class="en" dir="ltr">Your name</span></label>
@@ -210,6 +211,7 @@
           <label for="message">رسالتك <span class="en" dir="ltr">Your message</span></label>
           <textarea id="message" name="message" rows="4" required placeholder="حدثنا عن نشاطك وماذا تحتاج"></textarea>
           <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+          <a class="btn btn-whatsapp" href="https://wa.me/966595266637" rel="noopener">راسلنا على واتساب</a>
         </form>
       </div>
     </div>
@@ -221,6 +223,21 @@
       <a href="#hero" class="back-to-top">العودة للأعلى <span class="en" dir="ltr">Back to top</span></a>
     </div>
   </footer>
+
+  <!-- النموذج يفتح واتساب مباشرة — لا يوجد خادم في هذه الصفحة -->
+  <script>
+  (function(){
+    var f=document.querySelector('.contact-form');if(!f)return;
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var n=document.getElementById('name').value.trim(),
+          em=document.getElementById('email').value.trim(),
+          m=document.getElementById('message').value.trim();
+      if(!n||!em||!m)return;
+      window.open('https://wa.me/966595266637?text='+encodeURIComponent('اسم: '+n+'\nالبريد: '+em+'\nالرسالة: '+m),'_blank');
+    });
+  })();
+  </script>
 
 </body>
 </html>
